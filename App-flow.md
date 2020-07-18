@@ -1,4 +1,6 @@
 ###  App Flow
-![App flow](images/Appflow1.png)
-![App flow profile](images/Appflow2.png)
-![App flow bookmark](images/Appflow3.png)
+![App flow basic](images/basicUserJourney.png)
+![App flow profile](images/profile.png)
+![App flow bookmark](images/bookmark.png)
+![App flow search](images/search.png)
+![App flow tweetOptions](images/tweetOptions.png)
