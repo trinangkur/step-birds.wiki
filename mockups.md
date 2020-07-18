@@ -15,14 +15,20 @@
 # Tweet Popup
 ![tweetPopup](images/mockups/tweetPopup.jpg)
 
-# Delete Popup
+# Delete Tweet Popup
 ![deletePopup](images/mockups/deletePopup.jpg)
+
+# Delete Confirmation Popup
+![deleteConfirmationPopup](images/mockups/deleteConfirmationPopup.jpg)
 
 # Search Popup
 ![tweetPopup](images/mockups/searchPopup.jpg)
 
 # Search Tweeter
 ![searchTweeter](images/mockups/searchTweeter.jpg)
+
+# Search Hashtag
+![hashtagSearch](images/mockups/hashtagSearch.jpg)
 
 # Logout
 ![logoutPopup](images/mockups/logoutPopup.jpg)
