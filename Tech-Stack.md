@@ -4,5 +4,5 @@
 ![sqlite3](images/techStack/sqlite3.png)
 ![github](images/techStack/github.png)
 ![jamboard](images/techStack/jamboard.png)
-![zoom](images/techStack/zoom.jpng)
+![zoom](images/techStack/zoom.jpeg)
 ![vscode](images/techStack/vsc.jpg)
