@@ -2,5 +2,6 @@
 
 ![node](images/techStack/node.png)
 ![sqlite3](images/techStack/sqlite3.png)
-![vscode](images/techStack/vscode.jpg)
 ![github](images/techStack/github.png)
+![jamboard](images/techStack/jamboard.png)
+![vscode](images/techStack/vscode.jpg)
