@@ -1,3 +1,4 @@
 ### Tech Stack
 
-![home](images/techStack/node.png)
+![node](images/techStack/node.png)
+![sqlite3](images/techStack/sqlite3.png)
