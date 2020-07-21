@@ -23,6 +23,9 @@
 
 **nyc** : For checking test coverage
 
+## For Style Guide:
+**eslint** : [file link](https://github.com/trinangkur/step-birds/blob/master/.eslintrc.json)
+
 ### For installing packages:
 ````
 npm install
