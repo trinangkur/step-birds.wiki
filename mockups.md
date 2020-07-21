@@ -24,11 +24,11 @@
 # Search Popup
 ![tweetPopup](images/mockups/searchPopup.jpg)
 
-# Search Tweeter
-![searchTweeter](images/mockups/searchTweeter.jpg)
-
 # Search Hashtag
 ![hashtagSearch](images/mockups/hashtagSearch.jpg)
+
+# Search Tweeter
+![searchTweeter](images/mockups/searchTweeter.jpg)
 
 # Logout
 ![logoutPopup](images/mockups/logoutPopup.jpg)
