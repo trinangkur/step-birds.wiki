@@ -21,7 +21,7 @@
 # Delete Confirmation Popup
 ![deleteConfirmationPopup](images/mockups/deleteConfirmationPopup.jpg)
 
-# Search Popup
+# Search
 ![tweetPopup](images/mockups/searchPopup.jpg)
 
 # Search Hashtag
