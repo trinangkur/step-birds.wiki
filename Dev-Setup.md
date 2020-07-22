@@ -23,6 +23,8 @@
 
 **nyc** : For checking test coverage
 
+**eslint** : To maintain dev Style guide
+
 ## For Style Guide:
 **eslint** : [file link](https://github.com/trinangkur/step-birds/blob/master/.eslintrc.json)
 
