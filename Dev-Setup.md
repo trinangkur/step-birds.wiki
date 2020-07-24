@@ -25,6 +25,8 @@
 
 **eslint** : To maintain dev Style guide
 
+**sinon** : To mock functions during test
+
 ## For Style Guide:
 **eslint** : [file link](https://github.com/trinangkur/step-birds/blob/master/.eslintrc.json)
 
