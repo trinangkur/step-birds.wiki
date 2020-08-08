@@ -1,21 +1,20 @@
 1. **Using a framework for writing queries -** 
-For now, we are using a lot of functions for writing queries. Using one frame for writing queries would be better. (like -> knex.js)
+For now we are using string templates to write queries. Which will keep increasing as we add more features.
 
 2. **Set up our editor convention -**
-Having a common setting for prettier in VS CODE for a same project.
+Due to having different prettier settings in different dev’s editor we are facing unnecessary conflicts only for spaces.
 
-3. **Reducing CSS-**
-Extract out common CSS part in common classes to avoid repetition. Using any
-framework for writing CSS. (like -> SCSS)
+3. **Avoiding repetition in css-**
+We have redundancy in css which is making UI inconsistent.
 
-4. **Using framework to write frontend test-**
-It’s painful to test the frontend manually every time after adding one feature to check everything else is also working or not.
+4. **Avoiding repetition in frontend js code-**
+In the frontend and pug there are repetitions for creating the same elements.
 
-4. **Avoiding repetition in frontend code-**
-In the htmlGenerator and some places in pug, we have repetition for writing HTML.
+5. **Redundant Data store method-**
+Problem: Some methods in the data store have the same behaviour.
 
-6. **Using a different DB-**
-SQLite3 doesn’t have many constraints, and it is local to our machine. Migrate to some other DB.(like-> PostgreSQL, MySQL)
+6. **Checking for required parameters in handlers-**
+We are assuming that required parameters are sent to handlers right now.
 
-7. **More review on the layout of UI elements-**
-Fixing layout in UI, some Icons need to be placed properly.
+7. **Restructuring the tests-**
+There are large expected objects in our test files that’s making our tests messy.
